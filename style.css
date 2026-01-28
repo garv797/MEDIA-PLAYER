@@ -1,0 +1,43 @@
+body {
+    margin: 0px;
+    background-color: bisque;
+}
+
+.head {
+    margin: 0%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(158, 52, 52);
+    border: 2px solid black;
+    border-radius: 1px;
+    gap: 350px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-evenly;
+    color: burlywood;
+    cursor: pointer;
+
+}
+
+
+
+
+.logo h1 {
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: burlywood;
+    
+
+}
+
+.logo p {
+    color: burlywood;
+
+}
+.buttons h2{
+ margin-left: 100px;
+}
+
